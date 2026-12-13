@@ -5,7 +5,7 @@ def main():
     print("Do you like programming " + name + "?")
     answer = input()
     print("Great! You said " + answer + "?")
-    print("Let's start learning some Python today")
+    print("Let's keep learning Python today!")
 
 
 if __name__ == "__main__":
